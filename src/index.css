@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-flora-green-950: #152d1f;
+  --color-flora-green-900: #1c3d2a;
+  --color-flora-green-800: #234f36;
+  --color-flora-green-700: #2f6647;
+  --color-flora-green-600: #3d7e59;
+  --color-flora-green-100: #e7f0ea;
+  --color-flora-green-50: #f3f8f4;
+
+  --color-flora-beige-50: #fdfbf8;
+  --color-flora-beige-100: #faf6f0;
+  --color-flora-beige-200: #f2eadf;
+  --color-flora-beige-300: #e5d8c6;
+
+  --color-flora-rose-50: #fdf4f6;
+  --color-flora-rose-100: #fae6eb;
+  --color-flora-rose-200: #f3cbd5;
+  --color-flora-rose-400: #d98399;
+  --color-flora-rose-500: #c2647d;
+  --color-flora-rose-600: #a54b63;
+
+  --color-flora-lilac-50: #f7f4fb;
+  --color-flora-lilac-100: #ede6f7;
+  --color-flora-lilac-200: #dccfee;
+  --color-flora-lilac-400: #a78bc9;
+  --color-flora-lilac-600: #775a9e;
+}
+
+@layer base {
+  :root {
+    --background: 36 45% 97%;
+    --foreground: 146 37% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 146 37% 13%;
+    --primary: 146 39% 23%;
+    --primary-foreground: 36 45% 97%;
+    --secondary: 344 65% 94%;
+    --secondary-foreground: 344 38% 35%;
+    --accent: 266 48% 93%;
+    --accent-foreground: 266 32% 38%;
+    --muted: 36 28% 93%;
+    --muted-foreground: 146 14% 40%;
+    --border: 36 25% 87%;
+    --ring: 146 39% 28%;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background-color: #fdfbf8;
+    color: #152d1f;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
